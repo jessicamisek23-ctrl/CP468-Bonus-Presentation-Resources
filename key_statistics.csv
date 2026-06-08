@@ -1,0 +1,16 @@
+statistic,value,unit,context,source,year,url
+Canadian youth unemployment rate,17.6,percent,"Ages 15–24; approx 3× the adult rate","Statistics Canada Table 14-10-0287-01",2024,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701
+Canadian adult unemployment rate,5.8,percent,"Ages 25–54; comparison benchmark","Statistics Canada Table 14-10-0287-01",2024,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701
+Entry-level tech job postings decline,-40,percent,"LinkedIn postings; 2022 peak to 2024","LinkedIn Economic Graph",2024,https://economicgraph.linkedin.com
+New grads unable to find matching roles,62,percent,"Survey of Canadian recent graduates","RBC Future of Work",2024,https://rbcfutureskills.ca
+Junior finance role reduction (major banks),-30,percent,"Analyst class sizes; 2021–2024","Wall Street Oasis Compensation Survey; Goldman Sachs reporting",2024,https://www.wallstreetoasis.com
+Mentorship time reduction (fully remote new hires),-25,percent,"Compared to in-office onboarding","Stanford/NBER Bloom et al. 2022",2022,https://www.nber.org/papers/w28731
+Microsoft collaboration network narrowing (new hires),-17,percent,"First-year employee network breadth in distributed teams","Microsoft Work Trend Index",2023,https://www.microsoft.com/en-us/worklab/work-trend-index
+AI investment in financial services,$8B+,USD billions,"Global investment in AI automation tools","McKinsey Global Institute",2023,https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights/the-economic-potential-of-generative-ai
+AI/ML engineer job growth,47,percent year-over-year,"LinkedIn job posting growth","LinkedIn Economic Graph / WEF Future of Jobs 2025",2024,https://www.weforum.org/reports/the-future-of-jobs-report-2025
+Prompt engineer / AI integrator job growth,85,percent year-over-year,"LinkedIn job posting growth — emerging role","LinkedIn Economic Graph",2024,https://economicgraph.linkedin.com
+AI risk / compliance analyst growth,60,percent year-over-year,"Regulatory and audit function demand","WEF Future of Jobs Report 2025",2025,https://www.weforum.org/reports/the-future-of-jobs-report-2025
+Data engineer job growth,30,percent year-over-year,"Pipeline and infrastructure roles","LinkedIn Economic Graph",2024,https://economicgraph.linkedin.com
+AI product manager growth,40,percent year-over-year,"Human-AI interaction layer ownership","LinkedIn Economic Graph / WEF",2024,https://www.weforum.org/reports/the-future-of-jobs-report-2025
+Quant analyst (AI-augmented) growth,22,percent year-over-year,"Finance + ML hybrid profiles","WEF Future of Jobs Report 2025",2025,https://www.weforum.org/reports/the-future-of-jobs-report-2025
+Jobs at high risk from AI automation (Canada),30-40,percent of workforce,"Primarily routine cognitive tasks","Bank of Canada 2024",2024,https://www.bankofcanada.ca
